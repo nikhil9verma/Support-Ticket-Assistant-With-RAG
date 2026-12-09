@@ -274,18 +274,6 @@ Metrics are scraped from `/api/v1/metrics`.
 
 ---
 
-## 👥 Project Team
-
-| Name |
-|---|
-| Hasham Abdelrahman |
-| Enas Essam |
-| Hossam Ashraf |
-| Ahmed Magdy |
-| Randa Hamada |
-
----
-
 ## 🙏 Acknowledgements
 
 - [Groq](https://groq.com) — blazing-fast LLM inference API
